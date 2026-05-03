@@ -1,0 +1,25 @@
+# PlatformIO build and cache folders
+.pio/
+.piolibdeps/
+.pioenvs/
+
+# PlatformIO build artifacts
+*.bin
+*.elf
+*.hex
+
+# VS Code IDE settings
+.vscode/
+.vs/
+.idea/
+
+# General OS temporary files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Temporary and log files
+*~
+*.log
